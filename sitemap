@@ -1,0 +1,21 @@
+| File                                | Where it was shown                       |
+| ----------------------------------- | ---------------------------------------- |
+| package.json                        | Just above                               |
+| server/storage.ts                   | First read in this reply                 |
+| server/routes.ts                    | Written earlier in this session          |
+| server/index.ts                     | Written + edited earlier in this session |
+| shared/schema.ts                    | Written earlier in this session          |
+| client/src/index.css                | Written earlier                          |
+| client/src/App.tsx                  | Written earlier                          |
+| client/src/components/layout.tsx    | Written earlier                          |
+| client/src/pages/login.tsx          | Written earlier                          |
+| client/src/pages/dashboard.tsx      | Written earlier                          |
+| client/src/pages/listings.tsx       | Written earlier                          |
+| client/src/pages/listing-detail.tsx | Written earlier                          |
+| client/src/pages/leads.tsx          | Written earlier                          |
+| client/src/pages/market-reports.tsx | Written earlier                          |
+| client/src/pages/cma.tsx            | Written earlier                          |
+| client/src/pages/neighborhoods.tsx  | Written earlier                          |
+| client/src/pages/team.tsx           | Written earlier                          |
+| client/src/pages/not-found.tsx      | Written earlier                          |
+| .env.example                        | Written earlier                          |
